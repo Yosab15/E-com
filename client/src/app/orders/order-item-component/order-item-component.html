@@ -1,0 +1,77 @@
+<div class="container pt-4 flex-container">
+  <div class="basket-container">
+    <table class="table table-hover custom-table">
+      <thead>
+        <tr class="bg-info text-white">
+          <th>product</th>
+          <th></th>
+          <th>Description</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (item of orderData?.orderItems || []; track $index) {
+          <tr>
+            <td>
+              <a
+                class="text-dark text-decoration-none"
+                routerLink="/shop/product-details/{{ item.productItemId }}"
+                >{{ item.productName }}</a
+              >
+            </td>
+            <td>
+              <img [src]="getImageUrl(item.mainImage)" class="product-image img-fluid" alt="" />
+            </td>
+            <td class="description">
+              <!-- '{{item.}}' -->
+            </td>
+            <td>{{ item.price| currency: 'EGY' }}</td>
+            <td>{{ item.quantity }}</td>
+
+            <td>{{ item.quantity * item.price | currency: 'EGY' }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <div class="order-summary-conrainer">
+    <div class="order-summary bg-light text-uppercase text-info p-3 text-center">Order Summary</div>
+    <div class="order-details p-3">
+      <p style="font-style: italic">Shpping will br added on total price</p>
+
+      <ng-container>
+        <ul class="list-unstyled mb-4">
+          <li class="d-flex justify-content-between border-bottom py-3">
+            <strong class="text-muted">Order subTotal</strong>
+            <strong>{{ orderData?.subTotal | currency: 'EGY' }}</strong>
+          </li>
+
+          <li class="d-flex justify-content-between border-bottom py-3">
+            <strong class="text-muted">Order shipping</strong>
+            <strong>{{ (orderData?.subTotal || 0) - (orderData?.total || 0) | currency: 'EGY' }}</strong>
+          </li>
+
+          <li class="d-flex justify-content-between border-bottom py-3">
+            <strong class="text-muted">Order Status</strong>
+            <strong
+              [ngClass]="{
+                'text-warning': orderData?.status == 'Pending',
+                'text-danger': orderData?.status == 'PaymentFailed',
+                'text-success': orderData?.status == 'PaymentReceived',
+              }"
+              >{{ orderData?.status }}</strong
+            >
+          </li>
+
+          <li class="d-flex justify-content-between border-bottom py-3">
+            <strong class="text-muted">Order total</strong>
+            <strong>{{ orderData?.total | currency: 'EGY' }}</strong>
+          </li>
+        </ul>
+      </ng-container>
+    </div>
+  </div>
+</div>

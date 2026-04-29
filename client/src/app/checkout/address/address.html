@@ -1,0 +1,45 @@
+<div class="d-flex justify-content-between">
+  <button mat-raised-button (click)="UpdateAddress()" >Save Change Address</button>
+<button class="btn  "
+(click)="canEdit=!canEdit"
+[ngClass]="{'btn-success':canEdit==true,'btn-danger':canEdit==false}"
+>{{!canEdit?'Edit-disabled':'Edi-enabled'}}</button>
+</div>
+<form [formGroup]="address">
+      <mat-form-field class="p-1">
+        <mat-label>First name</mat-label>
+        <input matInput placeholder=" First name" [readonly]="!canEdit" formControlName="FirstName" required>
+      </mat-form-field>
+
+      <mat-form-field class="p-1">
+        <mat-label>Last name</mat-label>
+        <input matInput placeholder="Last name"[readonly]="!canEdit" formControlName="LastName" required>
+      </mat-form-field>
+
+      <mat-form-field  class="p-1">
+        <mat-label>Street</mat-label>
+        <input matInput placeholder="Street"[readonly]="!canEdit" formControlName="street" required>
+      </mat-form-field>
+
+      <mat-form-field class="p-1">
+        <mat-label>city</mat-label>
+        <input matInput placeholder="city"[readonly]="!canEdit" formControlName="City" required>
+      </mat-form-field>
+
+      <mat-form-field class="p-1">
+        <mat-label>zip</mat-label>
+        <input matInput placeholder="zip"[readonly]="!canEdit" formControlName="ZipCode" required>
+      </mat-form-field>
+
+      <mat-form-field class="p-1">
+        <mat-label>state</mat-label>
+        <input matInput placeholder="state"[readonly]="!canEdit" formControlName="State" required>
+      </mat-form-field>
+
+
+
+
+      <div>
+        <button  mat-button matStepperNext >Next</button>
+      </div>
+    </form>

@@ -1,0 +1,20 @@
+@if (delivery) {
+  <form [formGroup]="delivery">
+
+        <mat-radio-group (change)="SetShippingPrice()" formControlName="delivery"  aria-label="Select an option">
+          @for (item of deliveries || []; track $index) {
+            <mat-radio-button [value]="item.id">{{item.name}}
+              <p style="font-size:10px ;">{{item.description+""+item.deliveryTime}}</p>
+              <p style="font-size:12px ; font-weight: bold; ">{{item.price|currency:'EGY'}}</p>
+
+
+            </mat-radio-button>
+          }
+
+            </mat-radio-group>
+        <div >
+          <button mat-button matStepperPrevious>Back</button>
+          <button mat-button matStepperNext>Next</button>
+        </div>
+  </form>
+}

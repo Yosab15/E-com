@@ -1,0 +1,86 @@
+<div class=" container mt-5">
+
+    <div class="row">
+      <div class="col-12">
+
+        <div class="table-container">
+          <table class="table table-hover custom-table">
+            <thead>
+              <tr>
+                <th>Order</th>
+                <th>Image</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Total</th>
+                <th>Details</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (item of orders(); track $index) {
+              <tr>
+                <th routerLink="/orders/item"[queryParams]="{id:item.id}">#{{item.id}}</th>
+                <td>
+                  <div class="image-container">
+                    <img (click)="OpenModal(item.orderItems)" class="order-image" [src]="getImageUrl(getFirstImageOrderItem(item.orderItems))" alt="">
+                    @if ( item.orderItems.length > 1) {
+                      <span class="more-image">{{item.orderItems.length - 1}}</span>
+                    }
+                  </div>
+                </td>
+                <td>{{item.orderDate|date}}</td>
+                <td>
+
+                  <p class="btn" [ngClass]="{
+                'btn-warning': item?.status == 'Pending',
+                'btn-danger':item?.status == 'PaymentFailed',
+                'btn-success': item?.status == 'PaymentReceived',
+              }">
+              {{item.status}}
+            </p>
+
+                </td>
+                <td>{{item.total|currency:'EGP'}} </td>
+                <td>
+                  <button
+                    class="btn btn-info"
+                    [routerLink]="['/orders/item']"
+                    [queryParams]="{ id: item.id }">
+                    <i class="fa fa-info"></i>
+                  </button>
+                </td>
+              </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </div>
+</div>
+
+<!-- Button trigger modal -->
+<!-- <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#exampleModalCenter">
+  Images
+</button> -->
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModalCenter" tabindex="-1" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <!-- <h5 class="modal-title" id="exampleModalLongTitle">{{}}</h5> -->
+        <button (click)="CloseModal()" type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        @for (item of UrlImageModel(); track $index) {
+
+          <img [src]="getImageUrl(item)" width="400" class="order-image" alt="">
+
+        }
+      </div>
+      <div class="modal-footer">
+        <button (click)="CloseModal()" type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>

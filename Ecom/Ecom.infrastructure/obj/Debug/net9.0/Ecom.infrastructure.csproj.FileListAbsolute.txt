@@ -1,0 +1,17 @@
+D:\projects\Ecom\Ecom\Ecom.infrastructure\bin\Debug\net9.0\Ecom.infrastructure.deps.json
+D:\projects\Ecom\Ecom\Ecom.infrastructure\bin\Debug\net9.0\Ecom.infrastructure.runtimeconfig.json
+D:\projects\Ecom\Ecom\Ecom.infrastructure\bin\Debug\net9.0\Ecom.infrastructure.dll
+D:\projects\Ecom\Ecom\Ecom.infrastructure\bin\Debug\net9.0\Ecom.infrastructure.pdb
+D:\projects\Ecom\Ecom\Ecom.infrastructure\bin\Debug\net9.0\Ecom.core.dll
+D:\projects\Ecom\Ecom\Ecom.infrastructure\bin\Debug\net9.0\Ecom.core.pdb
+D:\projects\Ecom\Ecom\Ecom.infrastructure\obj\Debug\net9.0\Ecom.infrastructure.csproj.AssemblyReference.cache
+D:\projects\Ecom\Ecom\Ecom.infrastructure\obj\Debug\net9.0\Ecom.infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\Ecom\Ecom\Ecom.infrastructure\obj\Debug\net9.0\Ecom.infrastructure.AssemblyInfoInputs.cache
+D:\projects\Ecom\Ecom\Ecom.infrastructure\obj\Debug\net9.0\Ecom.infrastructure.AssemblyInfo.cs
+D:\projects\Ecom\Ecom\Ecom.infrastructure\obj\Debug\net9.0\Ecom.infrastructure.csproj.CoreCompileInputs.cache
+D:\projects\Ecom\Ecom\Ecom.infrastructure\obj\Debug\net9.0\Ecom.inf.54B89043.Up2Date
+D:\projects\Ecom\Ecom\Ecom.infrastructure\obj\Debug\net9.0\Ecom.infrastructure.dll
+D:\projects\Ecom\Ecom\Ecom.infrastructure\obj\Debug\net9.0\refint\Ecom.infrastructure.dll
+D:\projects\Ecom\Ecom\Ecom.infrastructure\obj\Debug\net9.0\Ecom.infrastructure.pdb
+D:\projects\Ecom\Ecom\Ecom.infrastructure\obj\Debug\net9.0\Ecom.infrastructure.genruntimeconfig.cache
+D:\projects\Ecom\Ecom\Ecom.infrastructure\obj\Debug\net9.0\ref\Ecom.infrastructure.dll

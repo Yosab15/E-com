@@ -1,0 +1,88 @@
+<section class="pt-5 d-flex justify-content-center align-items-center">
+  <div class="form-container">
+    <h2 class="text-center">Login</h2>
+    <form [formGroup]="formGroup" (ngSubmit)="Submit()">
+      <div class="form-group">
+        <label for="email"> email</label>
+        <input
+          type="email"
+          class="form-control"
+          formControlName="email"
+          [class.is-valid]="_email.valid"
+          [class.is-invalid]="_email.invalid && _email.touched"
+        />
+        @if (_email.hasError('required')) {
+          <span class="text-danger">email is required</span>
+        } @else if (_email.hasError('email')) {
+          <span class="text-danger">email format invalid Exmpale:test@ts.ts </span>
+        }
+      </div>
+      <div class="form-group">
+        <label for="password">password</label>
+        <input
+          type="password"
+          class="form-control"
+          formControlName="password"
+          [class.is-valid]="_password.valid"
+          [class.is-invalid]="_password.invalid && _password.touched"
+        />
+        @if (_password.hasError('required')) {
+          <span class="text-danger"> password is required </span>
+        } @else if (_password.hasError('pattern')) {
+          password must contain at least one number , one special character(#@$%*!.),and be at least
+          8 characters long.
+        }
+      </div>
+      <div class="form-group pt-2 ">
+        <button class="btn btn-dark w-100" [disabled]="formGroup.invalid" type="submit">
+          Login <i class="fa fa-sign-in"></i>
+        </button>
+      </div>
+      <div class="form-group">
+        <div class="d-flex justify-content-between align-items-center pt-3">
+          <button class="btn btn-danger" routerLink="/Account/Register">create account</button>
+          <button
+            type="button"
+            class="btn btn-primary"
+            data-toggle="modal"
+            data-target="#exampleModal"
+          >
+            forget password
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+<!-- Button trigger modal -->
+
+<!-- Modal -->
+<div
+  class="modal fade"
+  id="exampleModal"
+  tabindex="-1"
+  role="dialog"
+  aria-labelledby="exampleModalLabel"
+  aria-hidden="true"
+>
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">forget password</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+
+        <input type="text" class="form-control" [(ngModel)]="emailModel">
+
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+        <button type="button" (click)="SendEmailForgetPassword()" class="btn btn-primary">Sand</button>
+      </div>
+    </div>
+  </div>
+</div>
+</section>

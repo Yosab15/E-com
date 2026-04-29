@@ -1,0 +1,60 @@
+<section class="pt-5 d-flex justify-content-center align-items-center">
+  <div class="form-container">
+    <h2 class="text-center"> Rgister</h2>
+    <form [formGroup]="formGroup" (ngSubmit)="Submit()" >
+      <div class=" form-group">
+
+        <label for="username"> UserName</label>
+        <input type="text" class="form-control" formControlName="UserName"
+        [class.is-valid]="_Username.valid"
+        [class.is-invalid]="_Username.invalid&&_Username.touched">
+        @if (_Username.invalid==true) {
+        <span class="text-danger"> UserName is required </span>
+        }
+      </div>
+      <div class=" form-group">
+        <label for="DisplayName"> DisplayName</label>
+        <input type="text" class="form-control"formControlName="DisplayName"
+        [class.is-valid]="_DisplayName.valid"
+        [class.is-invalid]="_DisplayName.invalid&&_DisplayName.touched">
+
+        @if (_DisplayName.invalid==true) {
+        <span class="text-danger"> DisplayName is required </span>
+        }
+
+      </div>
+      <div class=" form-group">
+        <label for="email"> email</label>
+        <input type="email" class="form-control" formControlName="email"
+        [class.is-valid]="_email.valid"
+        [class.is-invalid]="_email.invalid&&_email.touched"
+        >
+        @if (_email.hasError('required')) {
+          <span class="text-danger">email is required</span>
+        }@else if (_email.hasError('email')) {
+          <span class="text-danger">email format invalid Exmpale:test@ts.ts </span>
+        }
+
+      </div>
+      <div class="form-group">
+        <label for="password">password</label>
+        <input type="password" class="form-control" formControlName="password"
+        [class.is-valid]="_password.valid"
+        [class.is-invalid]="_password.invalid&&_password.touched">
+        @if (_password.hasError('required')) {
+          <span class=" text-danger"> password is required </span>
+        }@else if (_password.hasError('pattern')) {
+            password must contain at least one number , one special character(#@$%*!.),and be at
+            least 8 characters long.
+        }
+      </div>
+      <div class="form-group">
+          <button class="btn btn-dark w-100" [disabled]="formGroup.invalid">
+            Register
+          </button>
+      </div>
+    </form>
+  </div>
+
+
+</section>

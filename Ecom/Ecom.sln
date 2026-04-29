@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Src", "Src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ecom.core", "Ecom.core\Ecom.core.csproj", "{588F381D-4328-4601-9EE8-33759A17E782}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ecom.infrastructure", "Ecom.infrastructure\Ecom.infrastructure.csproj", "{EDDD5777-B0CE-4B6B-B979-F7C40F392BAB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ecom.API", "Ecom.API\Ecom.API.csproj", "{66F96A38-EFB1-4E84-9EA6-248EB72110CF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{588F381D-4328-4601-9EE8-33759A17E782}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{588F381D-4328-4601-9EE8-33759A17E782}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{588F381D-4328-4601-9EE8-33759A17E782}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{588F381D-4328-4601-9EE8-33759A17E782}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EDDD5777-B0CE-4B6B-B979-F7C40F392BAB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EDDD5777-B0CE-4B6B-B979-F7C40F392BAB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EDDD5777-B0CE-4B6B-B979-F7C40F392BAB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EDDD5777-B0CE-4B6B-B979-F7C40F392BAB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66F96A38-EFB1-4E84-9EA6-248EB72110CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66F96A38-EFB1-4E84-9EA6-248EB72110CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66F96A38-EFB1-4E84-9EA6-248EB72110CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66F96A38-EFB1-4E84-9EA6-248EB72110CF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{588F381D-4328-4601-9EE8-33759A17E782} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{EDDD5777-B0CE-4B6B-B979-F7C40F392BAB} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{66F96A38-EFB1-4E84-9EA6-248EB72110CF} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {852AB6D3-2E4B-4B1F-AAE5-B637FCEF11C4}
+	EndGlobalSection
+EndGlobal

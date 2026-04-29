@@ -1,0 +1,189 @@
+<div class="container my-5">
+<div class="row">
+<!-- LEFT : IMAGES -->
+<div class="col-md-5">
+<div class="main-img">
+  <img [src]="getImageUrl(MainImage || (product() && product().photos && product().photos.length > 0 ? product().photos[0].imageName : ''))" alt="">
+<!-- <div class="zoom-box">
+<lib-ngx-image-zoom
+            [thumbImage]="
+              product()?.photos?.length
+                ? getImageUrl(MainImage || (product() && product().photos && product().photos.length > 0 ? product().photos[0].imageName : ''))
+                : ''
+            "
+            [fullImage]="
+              product()?.photos?.length
+                ? getImageUrl(MainImage || (product() && product().photos && product().photos.length > 0 ? product().photos[0].imageName : ''))
+                : ''
+            "
+            [zoomMode]="'hover'"
+            [magnification]="1.2"
+            [enableScrollZoom]="false"
+            [lensWidth]="180"
+            [lensHeight]="180"
+            [enableLens]="true"
+>
+</lib-ngx-image-zoom>
+</div> -->
+</div>
+
+      <!-- small images -->
+<div class="row previews" *ngIf="product() && product().photos">
+        @for (item of product().photos; track item.imageName) {
+<div class="col-3">
+<img
+              class="preview-img"
+              (click)="ReplaceImage(item.imageName)"
+              [src]="getImageUrl(item.imageName)"
+              alt="preview"
+            />
+</div>
+        }
+</div>
+</div>
+
+    <!-- RIGHT : CONTENT -->
+<div class="col-md-7">
+<div class="main-description px-2">
+<h4 class="category text-bold">Category: {{ product()?.categoryName }}</h4>
+
+        <div class="product-title text-bold my-3">
+          {{ product()?.name }}
+</div>
+
+        <div class="price-area my-4">
+<p class="old-price mb-1">
+<del>
+              {{ product()?.oldPrice | currency: 'EGY' }}
+</del>
+
+            <span class="old-price-discount text-danger">
+              (%{{ CaluclatDiscounte(product()?.oldPrice, product()?.newPrice) }}
+              off)
+</span>
+</p>
+
+          <p class="new-price text-bold">
+            {{ product()?.newPrice | currency: 'EGY' }}
+</p>
+
+          <p class="text-danger">quantity : {{ quantity }}</p>
+
+          <button (click)="DecrementBasket()" class="btn btn-danger m-2">
+<i class="fa fa-minus"></i>
+</button>
+
+          <button (click)="incrementBasket()" class="btn btn-dark">
+<i class="fa fa-plus"></i>
+</button>
+</div>
+
+        <!-- buttons -->
+<div class="buttons d-flex my-4">
+<div class="block">
+<a class="btn custom-btn bg-warning">
+<i class="fa fa-heart"></i>
+              Wishlist
+</a>
+</div>
+
+          <div class="block">
+<button (click)="AddToBasket()" class="btn custom-btn bg-primary">
+<i class="fa fa-shopping-cart"></i>
+              Add to cart
+</button>
+</div>
+
+          <div class="block">
+<button routerLink="/shop" class="btn custom-btn bg-info">
+<i class="fa fa-shopping-bag"></i>
+              shopping
+</button>
+</div>
+
+          <div class="block quantity">
+<input type="number" class="form-control" value="1" min="1" />
+</div>
+</div>
+
+        <!-- description -->
+<div class="product-details my-4">
+<p class="details-title">product details</p>
+
+          <p>
+            {{ product()?.description }}
+</p>
+</div>
+
+        <!-- questions -->
+<div class="row questions bg-light p-3 rounded-3">
+<div class="col-md-1">
+<i class="fa fa-comments"></i>
+</div>
+
+          <div class="col-md-11">Have a question about our products?</div>
+</div>
+
+        <!-- delivery -->
+<div class="delivery my-4">
+<p>
+<i class="fa fa-truck"></i>
+            Delivery done in 3 days
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- <div class="container similar-products my-4">
+<hr />
+<p class="display-5">Similar Products</p>
+
+  <div class="row">
+<div class="col-md-3">
+<div class="similar-product">
+<img
+          class="w-100"
+          src="https://source.unsplash.com/gsKdPcIyeGg"
+          alt="Preview"
+        />
+<p class="title">Lovely black dress</p>
+<p class="price">$100</p>
+</div>
+</div>
+<div class="col-md-3">
+<div class="similar-product">
+<img
+          class="w-100"
+          src="https://source.unsplash.com/sg_gRhbYXhc"
+          alt="Preview"
+        />
+<p class="title">Lovely Dress with patterns</p>
+<p class="price">$85</p>
+</div>
+</div>
+<div class="col-md-3">
+<div class="similar-product">
+<img
+          class="w-100"
+          src="https://source.unsplash.com/gJZQcirK8aw"
+          alt="Preview"
+        />
+<p class="title">Lovely fashion dress</p>
+<p class="price">$200</p>
+</div>
+</div>
+<div class="col-md-3">
+<div class="similar-product">
+<img
+          class="w-100"
+          src="https://source.unsplash.com/qbB_Z2pXLEU"
+          alt="Preview"
+        />
+<p class="title">Lovely red dress</p>
+<p class="price">$120</p>
+</div>
+</div>
+</div>
+</div> -->

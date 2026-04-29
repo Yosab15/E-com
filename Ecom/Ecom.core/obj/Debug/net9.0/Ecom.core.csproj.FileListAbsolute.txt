@@ -1,0 +1,12 @@
+D:\projects\Ecom\Ecom\Ecom.core\bin\Debug\net9.0\Ecom.core.deps.json
+D:\projects\Ecom\Ecom\Ecom.core\bin\Debug\net9.0\Ecom.core.dll
+D:\projects\Ecom\Ecom\Ecom.core\bin\Debug\net9.0\Ecom.core.pdb
+D:\projects\Ecom\Ecom\Ecom.core\obj\Debug\net9.0\Ecom.core.csproj.AssemblyReference.cache
+D:\projects\Ecom\Ecom\Ecom.core\obj\Debug\net9.0\Ecom.core.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\Ecom\Ecom\Ecom.core\obj\Debug\net9.0\Ecom.core.AssemblyInfoInputs.cache
+D:\projects\Ecom\Ecom\Ecom.core\obj\Debug\net9.0\Ecom.core.AssemblyInfo.cs
+D:\projects\Ecom\Ecom\Ecom.core\obj\Debug\net9.0\Ecom.core.csproj.CoreCompileInputs.cache
+D:\projects\Ecom\Ecom\Ecom.core\obj\Debug\net9.0\Ecom.core.dll
+D:\projects\Ecom\Ecom\Ecom.core\obj\Debug\net9.0\refint\Ecom.core.dll
+D:\projects\Ecom\Ecom\Ecom.core\obj\Debug\net9.0\Ecom.core.pdb
+D:\projects\Ecom\Ecom\Ecom.core\obj\Debug\net9.0\ref\Ecom.core.dll
